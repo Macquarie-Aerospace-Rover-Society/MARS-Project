@@ -45,3 +45,7 @@ flowchart BT
     lay4sci --Overlay--> lay1
 
 ```
+
+## Related notes
+- [Mapping & Autonomous Task](MappingAutonomousTask.md): ARCh 2026 requirements summary for the mapping and autonomous task.
+- [LocoM2 @ 45 degrees off axis](LocoM2OffAxisRange.md): base station radio range estimate when the rover is off the antenna axis.
